@@ -2,4 +2,5 @@ go 1.22
 
 use (
 	./hub-stub-example
+	./middleware-example
 )
