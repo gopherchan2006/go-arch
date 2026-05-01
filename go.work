@@ -4,4 +4,5 @@ use (
 	./hub-stub-example
 	./middleware-example
 	./cor-example
+	./event-bus-example
 )
