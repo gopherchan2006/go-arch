@@ -13,4 +13,5 @@ use (
 	./ports-adapters-example
 	./facade-example
 	./layered-example
+	./null-object-example
 )
