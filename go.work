@@ -6,4 +6,5 @@ use (
 	./cor-example
 	./event-bus-example
 	./value-object-example
+	./functional-options-example
 )
