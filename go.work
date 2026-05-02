@@ -16,4 +16,5 @@ use (
 	./null-object-example
 	./di-example
 	./graceful-shutdown-example
+	./immutable-config-example
 )
