@@ -8,4 +8,5 @@ use (
 	./value-object-example
 	./functional-options-example
 	./strategy-example
+	./pipeline-example
 )
