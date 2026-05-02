@@ -10,4 +10,5 @@ use (
 	./strategy-example
 	./pipeline-example
 	./repository-example
+	./ports-adapters-example
 )
