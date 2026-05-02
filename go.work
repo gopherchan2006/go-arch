@@ -7,4 +7,5 @@ use (
 	./event-bus-example
 	./value-object-example
 	./functional-options-example
+	./strategy-example
 )
