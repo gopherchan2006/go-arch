@@ -12,4 +12,5 @@ use (
 	./repository-example
 	./ports-adapters-example
 	./facade-example
+	./layered-example
 )
