@@ -15,4 +15,5 @@ use (
 	./layered-example
 	./null-object-example
 	./di-example
+	./graceful-shutdown-example
 )
