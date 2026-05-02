@@ -9,4 +9,5 @@ use (
 	./functional-options-example
 	./strategy-example
 	./pipeline-example
+	./repository-example
 )
